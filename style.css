@@ -57,9 +57,50 @@ nav a:hover{
 #corneliuskråka{
     display: grid;
     grid-template-columns: 1fr 2fr;
-
+    column-gap: 1em;
 }
 
 .pinramad{
     border: 2px solid black;
+    margin:20px;
 }
+
+.hinramad{
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.corneliuskråkabild{
+    display: block;
+    max-height: 300px;
+    max-width:400px;
+    
+    margin: auto;
+}
+
+#corneliuskråka h1{
+    text-align: center;
+}
+
+#corneliuskråka p{
+    text-align: center;
+}
+
+.pcitat{
+    font-family: garamond;
+    margin: 5px;
+}
+
+#intro{
+    display: grid;
+    grid-template-columns: 1fr;
+    border: 2px solid black;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#veckansfynd{
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+}
+
