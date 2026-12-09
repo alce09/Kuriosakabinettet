@@ -63,3 +63,29 @@ nav a:hover{
 .pinramad{
     border: 2px solid black;
 }
+
+.ruta1, .ruta2, .ruta3, .ruta4 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 275px;
+    height: 275px;
+    margin: 10px;
+    
+}
+
+.katalogmain{
+    grid-area: main;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 20px;
+    gap: 10px;
+    border: 2px solid black;
+    height: 600px;
+    border-radius: 15px;
+    
+}
+
+
