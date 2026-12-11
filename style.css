@@ -54,6 +54,10 @@ nav a:hover{
     color: goldenrod;
 }
 
+.indexmain div , article{
+    border-radius: 20px;
+}
+
 #corneliuskråka{
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -78,7 +82,7 @@ nav a:hover{
     margin: auto;
 }
 
-#corneliuskråka h1{
+#corneliuskråka h2{
     text-align: center;
 }
 
@@ -95,13 +99,91 @@ nav a:hover{
     display: grid;
     grid-template-columns: 1fr;
     border: 2px solid black;
-    margin-bottom: 20px;
+    margin-bottom: 40px;
     text-align: center;
 }
 
 #veckansfynd{
+    margin-top: 40px;
+
+
+    background-image: url("https://img.magnific.com/gratis-psd/illustration-av-pergamentpapper-isolerad_23-2151852527.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+
+    height: 500px;
+}
+
+#veckansfynd > div{
     display:grid;
     grid-template-columns: 1fr 2fr;
+    padding-bottom: 50px;
+    padding-right: 50px;
+}
+#veckansfynd > div > div{
+    border: 2px solid black;
+    text-align: center;
+    padding-left:50px;
+    padding-right:50px;
+    padding-top: 10px;
+    
+
+    
+}
+
+#veckansfynd > div > div h3{
+border: 2px solid black;
+border-radius: 20px;
+
+}
+
+.spegelbild{
+    display: block;
+    max-height: 300px;
+    max-width:400px;
+
+
+}
+
+#veckansfynd > div > div > div{
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+#veckansfynd > div > div > div img{
+    max-width: 100px;
+    max-height: 100px;
+    margin-top: 70px;
+}
+
+#veckansfynd > div > div > div p{
+    margin-top: 70px;
+}
+
+#veckansfynd > h2{
+    text-align: center;
+    margin-top: 10px;
+}
+
+#cta{
+    align-self: center;
+}
+
+.katalogk {
+    background-color: #B5A06A;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 18px;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    margin: 50px auto 0 auto;
+    
+}
+
+.katalogk:hover {
+    background-color: #927D4D;
 }
 
 
