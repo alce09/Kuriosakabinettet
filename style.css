@@ -1,4 +1,9 @@
+body{
+    
+    background-color:forestgreen ;
+}
 .container{
+    
     grid-template-rows: 100px 80px auto 100px;
     grid-template-areas: 
     
@@ -8,6 +13,13 @@
     "footer footer";
 }
 
+.container p{
+    color:antiquewhite;
+}
+
+#cta, img, section, article, h1, h2, p, nav {
+    filter: drop-shadow(2px 4px 5px rgba(0, 0, 0, 0.35));
+}
 header{
     grid-area: header;
     text-align: center;
@@ -65,12 +77,12 @@ nav a:hover{
 }
 
 .pinramad{
-    border: 2px solid black;
+    border: 2px solid goldenrod;
     margin:20px;
 }
 
 .hinramad{
-    border: 2px solid black;
+    border: 2px solid goldenrod;
     padding: 10px;
 }
 
@@ -98,7 +110,7 @@ nav a:hover{
 #intro{
     display: grid;
     grid-template-columns: 1fr;
-    border: 2px solid black;
+    border: 2px solid goldenrod;
     margin-bottom: 40px;
     text-align: center;
 }
@@ -107,7 +119,7 @@ nav a:hover{
     margin-top: 40px;
 
 
-    background-image: url("https://img.magnific.com/gratis-psd/illustration-av-pergamentpapper-isolerad_23-2151852527.jpg?semt=ais_hybrid&w=740&q=80");
+    background-image: url("https://img.magnific.com/gratis-foto/bakgrund-med-tragolv_53876-88628.jpg?semt=ais_hybrid&w=740&q=80");
     background-size: cover;
     background-position: center;
 
@@ -121,7 +133,7 @@ nav a:hover{
     padding-right: 50px;
 }
 #veckansfynd > div > div{
-    border: 2px solid black;
+    border: 2px solid goldenrod;
     text-align: center;
     padding-left:50px;
     padding-right:50px;
@@ -132,7 +144,7 @@ nav a:hover{
 }
 
 #veckansfynd > div > div h3{
-border: 2px solid black;
+border: 2px solid goldenrod;
 border-radius: 20px;
 
 }
@@ -143,6 +155,10 @@ border-radius: 20px;
     max-width:400px;
 
 
+}
+
+#röd{
+    color:brown;
 }
 
 #veckansfynd > div > div > div{
