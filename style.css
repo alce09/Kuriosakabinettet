@@ -2,6 +2,11 @@ body{
     
     background-color:forestgreen ;
 }
+
+img {
+    filter: sepia(60%) contrast(110%);
+}
+
 .container{
     
     grid-template-rows: 100px 80px auto 100px;
@@ -17,7 +22,7 @@ body{
     color:antiquewhite;
 }
 
-#cta, img, section, article, h1, h2, p, nav {
+#cta, section, article, h1, h2, p, nav {
     filter: drop-shadow(2px 4px 5px rgba(0, 0, 0, 0.35));
 }
 header{
@@ -202,7 +207,41 @@ border-radius: 20px;
     background-color: #927D4D;
 }
 
+.rutaa {
+    padding: 20px;
+    background-color: #B3906E;
+    border-radius: 9px;
+    border: 2px solid black;
+    text-align: center;
+    font-size: 40px;
+}
 
+.rutaa h3{
+    color: #282828;
+}
+
+#hejhej{
+    font-size: 30px;
+}
+
+.rutab{
+    padding: 20px;
+    background-color: #B3906E;
+    border-radius: 9px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+
+.värderaföremålmain{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.värderaföremålmain h2{
+    color: #282828;
+}
 
 .ruta1, .ruta2, .ruta3, .ruta4 {
     display: grid;
