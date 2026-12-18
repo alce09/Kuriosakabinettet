@@ -313,9 +313,10 @@ border-radius: 20px;
 
 .ruta1 {
 
-    display: flex;
-    align-items: flex-start;
-    gap: 5px;
+    display:grid;
+    grid-template-columns: 200px 1fr;
+    align-items: start;
+    gap: 20px;
 
 }
 
@@ -371,7 +372,16 @@ table {
     
 }
 
+.rubrik1, .rubrik2, .rubrik3, .rubrik4 {
+    margin: 0;
+    font-size: 15px;
+    
+}
 
+.innehåll1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    
 
   table, th, td {
     border: 2px solid black; /* Tjocklek, stil och färg på kanten */
