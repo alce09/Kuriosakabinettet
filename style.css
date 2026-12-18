@@ -2,6 +2,11 @@ body{
     
     background-color:forestgreen ;
 }
+
+img {
+    filter: sepia(60%) contrast(110%);
+}
+
 .container{
     
     grid-template-rows: 100px 80px auto 100px;
@@ -17,7 +22,7 @@ body{
     color:antiquewhite;
 }
 
-#cta, img, section, article, h1, h2, p, nav {
+#cta, section, article, h1, h2, p, nav {
     filter: drop-shadow(2px 4px 5px rgba(0, 0, 0, 0.35));
 }
 header{
@@ -156,7 +161,9 @@ border-radius: 20px;
 
 
 }
-
+.rubrik{
+    font-family: 'Times New Roman', Times, serif;
+}
 #röd{
     color:brown;
 }
@@ -202,7 +209,41 @@ border-radius: 20px;
     background-color: #927D4D;
 }
 
+.rutaa {
+    padding: 20px;
+    background-color: #B3906E;
+    border-radius: 9px;
+    border: 2px solid black;
+    text-align: center;
+    font-size: 40px;
+}
 
+.rutaa h3{
+    color: #282828;
+}
+
+#hejhej{
+    font-size: 30px;
+}
+
+.rutab{
+    padding: 20px;
+    background-color: #B3906E;
+    border-radius: 9px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+
+.värderaföremålmain{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.värderaföremålmain h2{
+    color: #282828;
+}
 
 .ruta1, .ruta2, .ruta3, .ruta4 {
     display: grid;
@@ -266,6 +307,32 @@ border-radius: 20px;
 
 }
 
+.auktionregler{
+    text-align: center;
+    margin: 30px;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+.auktioncontainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 30px;
+}
+
+.auktioncontainer article {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Gör så att linjerna smälter ihop till en enkel linje */
+  }
+
 .Tidsur {
     display: block;
     height: 260px;
@@ -302,4 +369,52 @@ border-radius: 20px;
     display: grid;
     grid-template-columns: 1fr;
     
+
+  table, th, td {
+    border: 2px solid black; /* Tjocklek, stil och färg på kanten */
+  }
+
+  th, td {
+    padding: 8px; /* Ger lite luft runt texten i cellerna */
+    text-align: left;
+  }
+.auktiontabellcontainer {
+    margin: 30px;
+    overflow-x: auto;
+}
+
+.auktiontable {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border: 2px solid black;
+    overflow: hidden;
+    background-color: antiquewhite;
+}
+
+.auktiontable th {
+    background-color: brown;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.auktiontable td {
+    padding: 12px;
+    border-top: 1px solid #999;
+    border-right: 1px solid #999;
+    text-align: left;
+}
+
+.auktiontable th:last-child,
+.auktiontable td:last-child {
+    border-right: none;
+}
+
+.auktiontable tr:nth-child(even) {
+    background-color: #D8C9A3;
+}
+
+.auktiontable tr:nth-child(odd) {
+    background-color: antiquewhite;
 }
