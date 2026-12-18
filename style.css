@@ -230,7 +230,14 @@ border-radius: 20px;
 #hejhej{
     font-size: 30px;
 }
-
+.rutaa{
+     padding: 20px;
+    background-color: #B3906E;
+    border-radius: 9px;
+    border: 2px solid black;
+    text-align: center;
+    font-size: 40px;
+}
 .rutab{
     padding: 20px;
     background-color: #B3906E;
